@@ -1,0 +1,6 @@
+{
+  "name": "Vòng Quay Gọi Tên Học Sinh",
+  "description": "Ứng dụng vòng quay may mắn gọi tên học sinh ngẫu nhiên với danh sách 33 học sinh, âm thanh chân thực, quản lý điểm danh và chia nhóm lớp học.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
